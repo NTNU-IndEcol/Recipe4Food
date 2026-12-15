@@ -38,5 +38,10 @@
   },
   "devDependencies": {
     "@babel/plugin-proposal-private-property-in-object": "^7.21.11"
+  },
+  "overrides": {
+    "webpack-dev-server@4.15.2": {
+      "webpack-dev-middleware": "7.4.6"
+    }
   }
 }
